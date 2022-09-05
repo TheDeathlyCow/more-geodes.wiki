@@ -1,0 +1,1 @@
+The wiki for this mod can be found in the [README](https://github.com/TheDeathlyCow/more-geodes/blob/main/README.md).
